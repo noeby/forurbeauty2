@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "915051935461",
+    "project_id": "for-ur-beauty",
+    "storage_bucket": "for-ur-beauty.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915051935461:android:e970928368eb4369d3460c",
+        "android_client_info": {
+          "package_name": "com.sisoper.forurbeauty"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU_IMWpcN57WYZbjhXYlDFgNJkzvhMyK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
